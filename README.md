@@ -12,7 +12,7 @@
   <img src="./atelier/languages.81a56284.svg" width="49%" alt="Top languages"/>
 </p>
 
-<p align="center"><img src="./atelier/activity.411ba1c0.svg" width="100%" alt="Contribution activity"/></p>
+<p align="center"><img src="./atelier/activity.7a1e6a74.svg" width="100%" alt="Contribution activity"/></p>
 
 <p align="center">
   <a href="https://github.com/mojtabakhoshhal/mojtabakhoshhal"><img src="./atelier/repo-1.bd453645.svg" width="49%" alt="mojtabakhoshhal"/></a>
@@ -21,6 +21,6 @@
   <a href="https://github.com/mojtabakhoshhal/dallass-miniapp"><img src="./atelier/repo-4.fa8e718b.svg" width="49%" alt="dallass-miniapp"/></a>
 </p>
 
-<p align="center"><img src="./atelier/footer.0b38acd0.svg" width="100%" alt="Footer"/></p>
+<p align="center"><img src="./atelier/footer.a2d4383b.svg" width="100%" alt="Footer"/></p>
 
 <!-- readme-atelier:end -->

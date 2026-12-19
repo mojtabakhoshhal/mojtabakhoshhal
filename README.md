@@ -8,11 +8,11 @@
 </p>
 
 <p align="center">
-  <img src="./atelier/stats.e51d82ae.svg" width="49%" alt="GitHub stats"/>
-  <img src="./atelier/languages.344ced01.svg" width="49%" alt="Top languages"/>
+  <img src="./atelier/stats.73a6cbac.svg" width="49%" alt="GitHub stats"/>
+  <img src="./atelier/languages.046671c1.svg" width="49%" alt="Top languages"/>
 </p>
 
-<p align="center"><img src="./atelier/activity.5b7b7d05.svg" width="100%" alt="Contribution activity"/></p>
+<p align="center"><img src="./atelier/activity.f50959b2.svg" width="100%" alt="Contribution activity"/></p>
 
 <p align="center">
   <a href="https://github.com/mojtabakhoshhal/erfan-motors-app"><img src="./atelier/repo-1.52759ac5.svg" width="49%" alt="erfan-motors-app"/></a>
@@ -21,6 +21,6 @@
   <a href="https://github.com/mojtabakhoshhal/mkh-nlp"><img src="./atelier/repo-4.1b648d0e.svg" width="49%" alt="mkh-nlp"/></a>
 </p>
 
-<p align="center"><img src="./atelier/footer.3d276803.svg" width="100%" alt="Footer"/></p>
+<p align="center"><img src="./atelier/footer.258d0ca3.svg" width="100%" alt="Footer"/></p>
 
 <!-- readme-atelier:end -->

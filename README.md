@@ -9,10 +9,10 @@
 
 <p align="center">
   <img src="./atelier/stats.94d30fc3.svg" width="49%" alt="GitHub stats"/>
-  <img src="./atelier/languages.b201777f.svg" width="49%" alt="Top languages"/>
+  <img src="./atelier/languages.6ddad5b8.svg" width="49%" alt="Top languages"/>
 </p>
 
-<p align="center"><img src="./atelier/activity.9eddaa4f.svg" width="100%" alt="Contribution activity"/></p>
+<p align="center"><img src="./atelier/activity.7286b56b.svg" width="100%" alt="Contribution activity"/></p>
 
 <p align="center">
   <a href="https://github.com/mojtabakhoshhal/erfan-motors-app"><img src="./atelier/repo-1.52759ac5.svg" width="49%" alt="erfan-motors-app"/></a>
@@ -21,6 +21,6 @@
   <a href="https://github.com/mojtabakhoshhal/mkh-nlp"><img src="./atelier/repo-4.1b648d0e.svg" width="49%" alt="mkh-nlp"/></a>
 </p>
 
-<p align="center"><img src="./atelier/footer.1f210898.svg" width="100%" alt="Footer"/></p>
+<p align="center"><img src="./atelier/footer.8b946e91.svg" width="100%" alt="Footer"/></p>
 
 <!-- readme-atelier:end -->
